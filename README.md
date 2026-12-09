@@ -1,6 +1,6 @@
 # Hi, I'm Maurício Silva 👋
 
-<p>
+<p align=center>
   <a href="https://www.linkedin.com/in/mauricior-silva/"><img src="https://skillicons.dev/icons?i=linkedin" height="29"/></a>
   
   <a href="mailto:mauriciorodriguess.silva@gmail.com" target="_blank">
