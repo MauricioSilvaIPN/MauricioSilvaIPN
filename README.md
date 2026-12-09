@@ -1,4 +1,4 @@
-# Hi, I'm Maurício Silva 👋
+<h1 align=center> Hi, I'm Maurício Silva 👋</h1>
 
 <p align=center>
   <a href="https://www.linkedin.com/in/mauricior-silva/"><img src="https://skillicons.dev/icons?i=linkedin" height="29"/></a>
